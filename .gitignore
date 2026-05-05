@@ -1,0 +1,19 @@
+# Secrets
+.env
+*.key
+*.pem
+
+# Dependencies
+node_modules/
+
+# Logs and runtime outputs
+logs/
+*.log
+
+# OS/editor clutter
+.DS_Store
+Thumbs.db
+.vscode/
+
+# Local temp
+temp/
